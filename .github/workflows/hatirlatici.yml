@@ -1,9 +1,7 @@
 name: Silkroad Hatirlatici
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'   # Her 5 dakikada bir çalışır
-  workflow_dispatch:         # İstediğinde elle test edebilmek için
+  workflow_dispatch:         # Sadece cron-job.org ve elle tetikleme aktif
 
 jobs:
   run-bot:
