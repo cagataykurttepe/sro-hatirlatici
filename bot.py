@@ -6,7 +6,7 @@ import requests
 # --- AYARLAR (GitHub Secrets'tan okunur) ---
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
-NOTIFY_BEFORE_MINUTES = 10
+NOTIFY_BEFORE_MINUTES = 5
 TIME_OFFSET_HOURS = 1
 TIMEZONE = ZoneInfo("Europe/Istanbul")
 
